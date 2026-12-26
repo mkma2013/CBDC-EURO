@@ -90,10 +90,8 @@ Code of Conduct.
 
 Official sources
 
-ECB: Digital euro overview
-ECB: How would it work?
-ECB: Privacy
-ECB: Digital euro pilot
+- [ECB: Digital euro FAQs](https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html)
+- [ECB: Progress on the digital euro (December 2026)](https://www.ecb.europa.eu/euro/digital_euro/progress/html/ecb.depro261202.en.html)
 
 For private vulnerability reporting, see SECURITY.md.
 
