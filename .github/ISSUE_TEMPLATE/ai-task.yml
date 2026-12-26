@@ -1,0 +1,22 @@
+name: AI collaboration task
+description: A small task drafted with an AI assistant, reviewed by a human
+title: "[ai] "
+labels: ["ai-collaboration"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should change, in one or two sentences?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Files or modules in scope, and what is out of scope.
+  - type: textarea
+    id: checks
+    attributes:
+      label: Human checks
+      description: Tests to run and policy assumptions a human must verify.
