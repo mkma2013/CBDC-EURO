@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Please report suspected vulnerabilities privately through GitHub's
-[Report a vulnerability page](https://github.com/mkma2013/Crypto-Dollar/security/advisories/new).
+[Report a vulnerability page](https://github.com/mkma2013/CBDC-EURO/security/advisories/new).
 Do not disclose vulnerability details, proof-of-concept material, or
 exploitable steps in a public issue, discussion, or pull request.
 
